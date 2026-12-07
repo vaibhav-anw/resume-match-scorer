@@ -1,0 +1,21 @@
+# Java / Spring Boot
+backend/target/
+*.class
+*.jar
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+
+# Local secrets and environment overrides
+.env
+.env.*
+!.env.example
+backend/src/main/resources/application-local.yml
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
